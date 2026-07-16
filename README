@@ -1,0 +1,22 @@
+# Car Price Predictor
+
+A Machine Learning project that predicts the selling price of used cars based on features such as manufacturing year, kilometers driven, fuel type, transmission, seller type, and ownership history.
+
+The project includes data preprocessing, model training using Scikit-learn, and a Flask-based web application for real-time price prediction.
+
+## Features
+- Predict used car prices
+- Data preprocessing and feature encoding
+- Machine Learning model using Scikit-learn
+- Flask web application
+- Simple and user-friendly interface
+
+## Tech Stack
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Flask
+- Joblib
+- HTML
+- CSS
